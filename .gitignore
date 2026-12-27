@@ -1,0 +1,14 @@
+# Secrets and local configuration
+.env
+
+# Python environment/cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime state and logs
+reservation_dates.json
+reservation_manager/scheduler_state.json
+reservation_manager/logs/
+
+[executed on device: shibata-HP-Pavilion-Sleekbook-14-PC (fa82f9d6-14e5-41e0-b3b3-31920e5d2c7b)]
