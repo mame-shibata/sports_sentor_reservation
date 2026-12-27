@@ -197,5 +197,3 @@ Selenium版はブラウザのユーザーデータディレクトリを利用し
 - Requests版とSelenium版を同時起動すると、同一アカウント・同一対象の処理が重複する可能性があります。
 - 管理画面にはログイン認証がないため、外部公開しないでください。
 - 自動予約の実行結果は予約サイト側で必ず確認してください。
-
-[executed on device: shibata-HP-Pavilion-Sleekbook-14-PC (fa82f9d6-14e5-41e0-b3b3-31920e5d2c7b)]
