@@ -1,0 +1,9 @@
+requests>=2.31
+beautifulsoup4>=4.12
+jpholiday>=0.1.10
+discordwebhook>=1.0.3
+discord.py>=2.3,<3
+numpy>=1.24
+selenium>=4.20
+
+[executed on device: shibata-HP-Pavilion-Sleekbook-14-PC (fa82f9d6-14e5-41e0-b3b3-31920e5d2c7b)]
