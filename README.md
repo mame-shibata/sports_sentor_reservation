@@ -60,7 +60,7 @@ Requests版とSelenium版は別プログラムです。同じ予約処理を両�
 リポジトリを取得し、仮想環境を作成します。
 
 ```bash
-git clone <このリポジトリのURL> reservation-manager
+git clone https://github.com/mame-shibata/sports_sentor_reservation.git reservation-manager
 cd reservation-manager
 python3 --version
 python3 -m venv .venv
